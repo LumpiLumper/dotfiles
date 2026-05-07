@@ -1,0 +1,8 @@
+*
+!.gitignore
+!zsh/
+!zsh/**
+!kitty/
+!kitty/**
+!nvim/
+!nvim/**
