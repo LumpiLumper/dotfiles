@@ -17,8 +17,6 @@ source $ZSH/oh-my-zsh.sh
 
 # User configuration
 
-eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
-
 export FPATH="~/.config/eza/completions/zsh:$FPATH"
 
 # export MANPATH="/usr/local/man:$MANPATH"
@@ -51,5 +49,4 @@ export FPATH="~/.config/eza/completions/zsh:$FPATH"
 alias ls="eza"
 alias lt="eza --tree"
 
-source /opt/ros/humble/setup.zsh
 export PATH="$HOME/.local/bin:$PATH"
